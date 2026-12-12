@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>متحف الضاد | جمال اللغة العربية</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Tahoma,Arial,sans-serif;
+ background:#fffaf0;
+ color:#263238;
+ line-height:1.9;
+}
+header{
+ background:linear-gradient(135deg,#075b48,#13866b);
+ color:white;text-align:center;padding:35px 15px;
+}
+header h1{font-size:38px;margin:5px}
+header p{font-size:18px}
+nav{
+ background:#f2c46d;padding:12px;
+ text-align:center;position:sticky;top:0;z-index:5;
+}
+nav a{
+ color:#174b3c;text-decoration:none;
+ margin:8px;font-weight:bold;
+}
+.hero{
+ text-align:center;padding:45px 15px;
+ background:linear-gradient(120deg,#fff1ce,#f9dfac);
+}
+.hero h2{color:#075b48;font-size:30px}
+.btn{
+ background:#08765b;color:white;border:0;
+ padding:12px 25px;border-radius:25px;
+ cursor:pointer;font-size:17px;
+ text-decoration:none;display:inline-block;
+}
+section{padding:35px 18px;text-align:center}
+section h2{color:#08765b;font-size:27px}
+.cards{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:18px;max-width:1000px;margin:auto;
+}
+.card{
+ background:white;padding:22px;border-radius:18px;
+ box-shadow:0 3px 14px #00000012;
+ border-bottom:5px solid #d6a64c;
+}
+.card .symbol{font-size:48px}
+.card h3{color:#98651b}
+.letter{
+ display:inline-block;background:#08765b;color:white;
+ margin:7px;padding:12px 18px;border-radius:12px;
+ font-size:30px;
+}
+.quiz{
+ background:#e9f4ed;border-radius:18px;
+ max-width:650px;margin:auto;padding:25px;
+}
+.quiz button{
+ margin:7px;padding:10px 20px;
+ border:0;border-radius:10px;
+ background:#d8b15f;cursor:pointer;font-size:17px;
+}
+#result{font-weight:bold;color:#075b48}
+footer{
+ background:#075b48;color:white;text-align:center;
+ padding:25px;margin-top:30px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div style="font-size:55px">📜 🪶 ✨</div>
+<h1>متحف الضاد</h1>
+<p>رحلة في جمال اللغة العربية وسحر حروفها</p>
+<p>مدرسة أم كلثوم بنت الرسول الأساسية للبنات</p>
+</header>
+
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#beauty">جمال العربية</a>
+<a href="#letters">الحروف</a>
+<a href="#treasures">كنوز لغتنا</a>
+<a href="#quiz">اختبري نفسك</a>
+</nav>
+
+<div class="hero" id="home">
+<h2>أهلًا بكن في رحاب لغة الضاد</h2>
+<p>هنا نبحر بين الحروف والكلمات، ونكتشف كنوز لغتنا العربية الخالدة.</p>
+<p style="font-size:65px">🌸 عَربيّتي هُويّتي 🌸</p>
+<a class="btn" href="#beauty">ابدئي الرحلة</a>
+</div>
+
+<section id="beauty">
+<h2>🌟 لماذا نحب اللغة العربية؟</h2>
+<div class="cards">
+<div class="card">
+<div class="symbol">💎</div>
+<h3>لغة الجمال</h3>
+<p>تتميز العربية بجمال ألفاظها وروعة تعبيرها وثراء مفرداتها.</p>
+</div>
+<div class="card">
+<div class="symbol">📚</div>
+<h3>لغة العلم والمعرفة</h3>
+<p>لغة غنية بالعلوم والآداب والثقافة والمعارف الإنسانية.</p>
+</div>
+<div class="card">
+<div class="symbol">🌙</div>
+<h3>لغة القرآن الكريم</h3>
+<p>اختار الله اللغة العربية لتكون لغة القرآن الكريم.</p>
+</div>
+</div>
+</section>
+
+<section id="letters" style="background:#fff1d6">
+<h2>🔠 حديقة الحروف العربية</h2>
+<p>ثمانية وعشرون حرفًا تصنع عالمًا من الجمال والإبداع.</p>
+<div>
+<span class="letter">أ</span><span class="letter">ب</span>
+<span class="letter">ت</span><span class="letter">ث</span>
+<span class="letter">ج</span><span class="letter">ح</span>
+<span class="letter">خ</span><span class="letter">د</span>
+<span class="letter">ذ</span><span class="letter">ر</span>
+<span class="letter">ز</span><span class="letter">س</span>
+<span class="letter">ش</span><span class="letter">ص</span>
+<span class="letter">ض</span><span class="letter">ط</span>
+<span class="letter">ظ</span><span class="letter">ع</span>
+<span class="letter">غ</span><span class="letter">ف</span>
+<span class="letter">ق</span><span class="letter">ك</span>
+<span class="letter">ل</span><span class="letter">م</span>
+<span class="letter">ن</span><span class="letter">هـ</span>
+<span class="letter">و</span><span class="letter">ي</span>
+</div>
+</section>
+
+<section id="treasures">
+<h2>🏺 كنوز من لغتنا الجميلة</h2>
+<div class="cards">
+<div class="card">
+<div class="symbol">✍️</div>
+<h3>الخط العربي</h3>
+<p>فن أصيل تتجلى فيه روعة الحروف وتناسق الكلمات.</p>
+</div>
+<div class="card">
+<div class="symbol">📖</div>
+<h3>الشعر العربي</h3>
+<p>ديوان العرب ومرآة مشاعرهم وحكاياتهم.</p>
+</div>
+<div class="card">
+<div class="symbol">🌷</div>
+<h3>الأمثال والحكم</h3>
+<p>عبارات قصيرة تحمل معاني عظيمة ودروسًا مفيدة.</p>
+</div>
+<div class="card">
+<div class="symbol">🖋️</div>
+<h3>الخط العربي الأصيل</h3>
+<p>من الخط الكوفي إلى خط النسخ والثلث والديواني.</p>
+</div>
+</div>
+</section>
+
+<section id="quiz">
+<h2>🎯 اختبري معلوماتك اللغوية</h2>
+<div class="quiz">
+<h3 id="question">ما الحرف الذي تتميز به اللغة العربية؟</h3>
+<div id="answers">
+<button onclick="check(false)">السين</button>
+<button onclick="check(true)">الضاد</button>
+<button onclick="check(false)">الميم</button>
+</div>
+<p id="result"></p>
+<button class="btn" onclick="nextQuestion()">السؤال التالي</button>
+</div>
+</section>
+
+<section style="background:#fff1d6">
+<h2>💚 رسالة إلى لغتي العربية</h2>
+<p style="font-size:22px;color:#075b48">
+لغتي العربية، أنتِ فخر هويتي، ونبض حضارتي، وسأظل أعتز بكِ وأحافظ عليكِ.
+</p>
+<h2>🌹 لغتي هويتي... وبالضاد نرتقي 🌹</h2>
+</section>
+
+<footer>
+<p>مدرسة أم كلثوم بنت الرسول الأساسية للبنات</p>
+<p>إعداد: د. ميس الزعبي</p>
+<p>احتفاءً باللغة العربية وجمالياتها</p>
+</footer>
+
+<script>
+const questions=[
+{q:"ما الحرف الذي تتميز به اللغة العربية؟",
+a:["السين","الضاد","الميم"],c:1},
+{q:"كم عدد حروف اللغة العربية؟",
+a:["28","26","30"],c:0},
+{q:"ما لغة القرآن الكريم؟",
+a:["الإنجليزية","الفرنسية","العربية"],c:2},
+{q:"ما الفن الذي يهتم بجمال كتابة الحروف؟",
+a:["الخط العربي","الرسم فقط","الموسيقى"],c:0}
+];
+let index=0;
+function showQuestion(){
+ let q=questions[index];
+ document.getElementById("question").textContent=q.q;
+ document.getElementById("answers").innerHTML=
+ q.a.map((a,i)=>`<button onclick="check(${i===q.c})">${a}</button>`).join("");
+ document.getElementById("result").textContent="";
+}
+function check(correct){
+ document.getElementById("result").textContent=
+ correct?"أحسنتِ! إجابة صحيحة 🌟":"حاولي مرة أخرى، أنتِ قادرة! 🌷";
+}
+function nextQuestion(){
+ index=(index+1)%questions.length;
+ showQuestion();
+}
+</script>
+</body>
+</html>
